@@ -10,9 +10,8 @@ I specialize in clean systems design, performance optimization, and cross-platfo
 
 I'm currently expanding into back-end and multiplayer systems development while building an online head-to-head pinball game.
 
-#### Current engineering focus
+#### Current focus
 - Clean architecture and maintainable systems design
-- Integrating AI tooling into production-level development workflows
 - Adapting my gameplay and UI systems knowledge to Unreal Engine 5 and C++
 
 #### Fun facts
