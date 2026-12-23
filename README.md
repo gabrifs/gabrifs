@@ -8,7 +8,7 @@ I'm a Unity Gameplay Systems Engineer with 9+ years of experience building scala
 
 I specialize in clean systems design, performance optimization, and cross-platform development workflows — with a track record on long-term live educational platforms deployed across WebGL, Android, and iOS.
 
-I'm currently expanding into back-end and multiplayer systems development while building an online head-to-head pinball game.
+I'm currently expanding into back-end and Unreal Engine 5, with a focus on C++ gameplay programming.
 
 #### Current focus
 - Clean architecture and maintainable systems design
